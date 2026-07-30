@@ -1,0 +1,575 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#fff;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 80px;
+}
+
+.logo{
+font-size:38px;
+font-weight:bold;
+}
+
+nav a{
+text-decoration:none;
+margin:0 18px;
+color:#444;
+font-size:18px;
+}
+
+nav a:hover{
+color:#ff9800;
+}
+
+button{
+background:#ff9800;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:70px 80px;
+}
+
+.left{
+width:50%;
+}
+
+.left h1{
+font-size:60px;
+line-height:75px;
+}
+
+.left span{
+color:#ff9800;
+}
+
+.left p{
+margin:25px 0;
+font-size:20px;
+color:#666;
+line-height:35px;
+}
+
+.left a{
+display:inline-block;
+background:#ff9800;
+color:white;
+text-decoration:none;
+padding:15px 30px;
+border-radius:8px;
+}
+
+.right img{
+width:520px;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 50px auto;
+}
+
+.hero-text{
+    width: 50%;
+}
+
+.hero-image{
+    width: 50%;
+    text-align: center;
+}
+
+.hero-image img{
+    width: 400px;
+    max-width: 100%;
+}
+.popular{
+    width:90%;
+    margin:80px auto;
+    text-align:center;
+}
+
+.title h2{
+    font-size:40px;
+    font-weight:bold;
+}
+
+.title p{
+    color:#777;
+    margin:15px 0 40px;
+}
+
+.recipe-box{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.card{
+    width:260px;
+    background:#fff;
+    border:1px solid #ddd;
+    border-radius:15px;
+    padding:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.card img{
+    width:100%;
+    height:170px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.card h3{
+    margin:15px 0 10px;
+}
+
+.card p{
+    color:#666;
+    font-size:15px;
+    line-height:22px;
+}
+
+.card button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    background:#fff;
+    cursor:pointer;
+}
+
+.card .active{
+    background:#ff9800;
+    color:#fff;
+    border:none;
+}
+.explore{
+    width:90%;
+    margin:80px auto;
+    text-align:center;
+}
+
+.explore h2{
+    font-size:40px;
+    color:#222;
+}
+
+.explore p{
+    color:#777;
+    margin:15px 0 35px;
+}
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.box{
+    width:250px;
+    position:relative;
+}
+
+.box img{
+    width:100%;
+    height:180px;
+    border-radius:15px;
+    object-fit:cover;
+}
+
+.box span{
+    position:absolute;
+    bottom:12px;
+    left:12px;
+    color:white;
+    font-weight:bold;
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+.buttons button{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:#eee;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.buttons .active{
+    background:#ff9800;
+    color:white;
+}
+
+/* Contest */
+
+.contest{
+    width:90%;
+    margin:100px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.left{
+    width:45%;
+}
+
+.left h2{
+    font-size:42px;
+    color:#222;
+}
+
+.left p{
+    color:#777;
+    margin:20px 0;
+    line-height:28px;
+}
+
+.left a{
+    display:inline-block;
+    padding:12px 28px;
+    background:#ff9800;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+.right{
+    width:45%;
+    text-align:right;
+}
+
+.right img{
+    width:380px;
+    height:380px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+button{
+    padding: 12px 25px;
+    background: white;
+    color: black;
+    border: 2px solid #e4b621;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: #e942ff;
+    color: white;
+    border-radius: 25px;
+}
+
+.details-btn{
+    padding:12px 25px;
+    border:2px solid #ca0b25;
+    background:white;
+    color:black;
+    border-radius:8px;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.details-btn:hover{
+    background:#da8ad6;
+    color:white;
+    border-radius:25px;
+}
+
+.explore-btn{
+    background: blue;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;   /* Round button */
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.explore-btn:hover{
+    background: darkblue;
+}
+
+.chef-box{
+    position: relative;
+    width: 380px;
+    height: 380px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rotate-border{
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    border-radius: 50%;
+    background: conic-gradient(
+        transparent,
+        #00e5ff,
+        #00e5ff,
+        transparent,
+        transparent
+    );
+    animation: rotate 2s linear infinite;
+}
+
+.rotate-border::before{
+    content: "";
+    position: absolute;
+    inset: 10px;
+    background: white;
+    border-radius: 50%;
+}
+
+.chef-box img{
+    position: relative;
+    width: 250px;
+    z-index: 2;
+}
+
+@keyframes rotate{
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+body{
+    margin:0;
+    background:#111;
+    overflow-x:hidden;
+}
+
+/* Top Light */
+.top-light{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:6px;
+    background:linear-gradient(90deg,
+    red,orange,yellow,lime,cyan,blue,violet,red);
+    background-size:400%;
+    animation:rgbMove 4s linear infinite;
+    z-index:9999;
+}
+
+/* Bottom Light */
+.bottom-light{
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:6px;
+    background:linear-gradient(90deg,
+    red,orange,yellow,lime,cyan,blue,violet,red);
+    background-size:400%;
+    animation:rgbMove 4s linear infinite;
+    z-index:9999;
+}
+
+/* Left Light */
+.left-light{
+    position:fixed;
+    top:0;
+    left:0;
+    width:6px;
+    height:100%;
+    background:linear-gradient(
+    red,orange,yellow,lime,cyan,blue,violet,red);
+    background-size:400%;
+    animation:rgbMove 4s linear infinite;
+    z-index:9999;
+}
+
+/* Right Light */
+.right-light{
+    position:fixed;
+    top:0;
+    right:0;
+    width:6px;
+    height:100%;
+    background:linear-gradient(
+    red,orange,yellow,lime,cyan,blue,violet,red);
+    background-size:400%;
+    animation:rgbMove 4s linear infinite;
+    z-index:9999;
+}
+
+/* RGB Animation */
+@keyframes rgbMove{
+    0%{
+        background-position:0% 50%;
+        box-shadow:0 0 10px red,
+                   0 0 20px blue,
+                   0 0 30px cyan;
+    }
+    50%{
+        background-position:100% 50%;
+        box-shadow:0 0 20px lime,
+                   0 0 40px yellow,
+                   0 0 60px magenta;
+    }
+    100%{
+        background-position:0% 50%;
+        box-shadow:0 0 10px red,
+                   0 0 20px blue,
+                   0 0 30px cyan;
+    }
+}
+.top-light,
+.bottom-light,
+.left-light,
+.right-light{
+    z-index:99999;
+}
+
+.rgb-border,
+.rgb-border::before,
+.rgb-border::after{
+    border-radius: 40px;
+}
+/* Top */
+.top-light{
+    position:fixed;
+    top:0;
+    left:10px;
+    width:calc(100% - 20px);
+}
+.content {
+    position: relative;
+    z-index: 10;
+    background: transparent;
+}
+body{
+    background: #ffffff;
+}
+
+.hero{
+    background: #ffffff;
+    color: #000;
+}
+
+/* اگر RGB Effect کے لیے Black Overlay لگایا ہوا ہے تو ہٹا دیں */
+.hero::before,
+.hero::after{
+    display: none;
+}
+.container{
+    background: #fff;
+    border-radius: 50px;
+    padding: 20px;
+}
+.rgb-border{
+    border: 4px solid;
+    border-radius: 40px; /* کونے گول */
+}
+.container{
+    background: white;
+    border-radius: 50px;
+    box-shadow:
+        0 0 10px red,
+        0 0 20px blue,
+        0 0 30px green;
+}
+.hero-text h1{
+    font-size: 80px;
+    font-weight: bold;
+
+    background: linear-gradient(
+        90deg,
+        red,
+        orange,
+        yellow,
+        lime,
+        cyan,
+        blue,
+        violet,
+        red
+    );
+
+    background-size: 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: rgbText 6s linear infinite;
+}
+
+@keyframes rgbText{
+    0%{
+        background-position: 0%;
+    }
+    100%{
+        background-position: 400%;
+    }
+}
+.hero-text h1{
+    text-shadow:
+        0 0 10px red,
+        0 0 20px blue,
+        0 0 30px lime;
+}
+.hero-text h1{
+    font-size: 80px;
+    font-weight: 800;
+    color: white;
+
+    text-shadow:
+        0 0 5px red,
+        0 0 10px orange,
+        0 0 15px yellow,
+        0 0 20px lime,
+        0 0 25px cyan,
+        0 0 30px blue,
+        0 0 35px violet;
+
+    animation: rgbGlow 2s linear infinite;
+}
+
+@keyframes rgbGlow{
+    0%{
+        text-shadow:
+        0 0 5px red,
+        0 0 10px orange;
+    }
+
+    50%{
+        text-shadow:
+        0 0 10px cyan,
+        0 0 20px blue;
+    }
+
+    100%{
+        text-shadow:
+        0 0 10px violet,
+        0 0 20px red;
+    }
+}
